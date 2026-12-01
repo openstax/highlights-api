@@ -9,7 +9,7 @@ class Api::V0::SwaggerController < ApplicationController
   swagger_root do
     key :swagger, '2.0'
     info do
-      key :version, '0.1.0'
+      key :version, '0.3.0'
       key :title, 'OpenStax Highlights API'
       key :description, <<~DESC
         The highlights API for OpenStax.
